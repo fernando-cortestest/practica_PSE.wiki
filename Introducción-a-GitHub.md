@@ -1,4 +1,3 @@
-Welcome to the practica_PSE wiki!
 
 El objetivo principal de la practica es aprender a usar GitHub y mejorar el desarrollo de software mediante la implementación de un sistema de control de versiones. Se busca optimizar la gestión de cambios en el código fuente, facilitar la colaboración en equipo, garantizar la integridad del código y promover buenas prácticas de desarrollo. Esto se logrará mediante la configuración y el uso efectivo de un sistema de control de versiones. A continuación se muestra el procedimeinto completo. 
 1. Primero entré con mi cuenta a la página de Github (https://github.com/)
