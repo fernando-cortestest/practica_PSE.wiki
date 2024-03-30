@@ -1,9 +1,9 @@
 Welcome to the practica_PSE wiki!
 
 El objetivo principal de la practica es aprender a usar GitHub y mejorar el desarrollo de software mediante la implementación de un sistema de control de versiones. Se busca optimizar la gestión de cambios en el código fuente, facilitar la colaboración en equipo, garantizar la integridad del código y promover buenas prácticas de desarrollo. Esto se logrará mediante la configuración y el uso efectivo de un sistema de control de versiones. A continuación se muestra el procedimeinto completo. 
-1. Primero entré con mi cuenta a la página de Github [[**](https://github.com/)https://github.com/**](https://github.com/)
+1. Primero entré con mi cuenta a la página de Github (https://github.com/)
 2. Busqué el apartado para crear un nuevo directorio.
-3. Escogí un nombre para mi nuevo directorio, seleccione el directorio como público y marqué la casilla Add a README fil.
+3. Escogí un nombre para mi nuevo directorio, seleccione el directorio como público y marqué la casilla Add a README file.
 4. Di click en el botón Code y copié la direccion web del directorio, observe que se ecneuntrá solo un archivo README.mb donde .mb indica un archivo en formato Markdown. 
 5. Posteriormente abrí la terminal de Git CMD para utilizar la línea de comandos de git, con la instrucción cd me cambie al directorio local donde trabajaré, luego escribí la instrucción git clone <https address> donde https address es la direccion de mi directorio de github. Por último ejecute dir para verificar que ya tengo una copia del directorio en mi computadora, como se muestra en la figura 5 a continuación. 
 6. Ejecuté en la terminal la instrucción git status, la cual sirve para revisar el estado de mi directorio trás algún cambio realizado. 
